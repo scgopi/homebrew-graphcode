@@ -1,6 +1,6 @@
 cask "graphcode" do
-  version "0.1.89"
-  sha256 "bbe384d13e15d3c62447f14d8f744cb9876bec30c92e191d02774ad09b59e850"
+  version "0.1.90"
+  sha256 "6ef0dcaf742f7050c5682b63e2997348ec894267c40fcc067e033792c9478a28"
 
   url "https://github.com/scgopi/GraphCode/releases/download/v#{version}/graphcode-macos-arm64.dmg"
   name "GraphCode"
