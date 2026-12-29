@@ -1,6 +1,6 @@
 cask "graphcode@beta" do
-  version "0.1.94-beta5"
-  sha256 "7952ed6e3d64ede0c96947cf1a797a82a0e46f6f6716b85e6c0eb8c33cdf8c0a"
+  version "0.1.94-beta6"
+  sha256 "230e55f93e623acbe00ca8481a4af3f481f32dd76296930affbe86b0bd1add32"
 
   # No `v` in the path: betas are tagged bare (0.1.9-beta1) while releases carry
   # the prefix (v0.1.9), which is also why `make tap-bump CHANNEL=beta` keeps a
